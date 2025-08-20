@@ -1,0 +1,52 @@
+[
+  {
+    "name": "Chocolate Cake",
+    "category": "Bakery",
+    "price": 350.00
+  },
+  {
+    "name": "Almond Cookies",
+    "category": "Bakery",
+    "price": 120.00
+  },
+  {
+    "name": "Multigrain Bread",
+    "category": "Bakery",
+    "price": 80.00
+  },
+  {
+    "name": "Vanilla Muffin",
+    "category": "Bakery",
+    "price": 60.00
+  },
+  {
+    "name": "Strawberry Tart",
+    "category": "Dessert",
+    "price": 150.00
+  },
+  {
+    "name": "Blueberry Pie",
+    "category": "Dessert",
+    "price": 200.00
+  },
+  {
+    "name": "Croissant",
+    "category": "Pastry",
+    "price": 90.00
+  },
+  {
+    "name": "Cheese Danish",
+    "category": "Pastry",
+    "price": 110.00
+  },
+  {
+    "name": "Lemon Cake",
+    "category": "Bakery",
+    "price": 300.00
+  },
+  {
+    "name": "Cinnamon Roll",
+    "category": "Pastry",
+    "price": 95.00
+  }
+]
